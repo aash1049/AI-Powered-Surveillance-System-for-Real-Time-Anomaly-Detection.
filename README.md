@@ -1,0 +1,2 @@
+# AI-Powered-Surveillance-System-for-Real-Time-Anomaly-Detection.
+In this project the CCTV cameras first capture live video and send it to our AI system.The video is cleaned and prepared during pre-processing.Then, the AI model detects people,vehicles, and suspicious activities. Next, the decision module analyzes the behaviour and decides whether it is normal or suspicious. If anything is wrong it sends alerts.
